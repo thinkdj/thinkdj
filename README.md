@@ -2,7 +2,9 @@
 
 <!-- Oct 2026  -->
 
-I'm a solo founder since 2010s: Ideation > Design > Code > DevOps > Launch. Day job: UX Designer / UX Engineer
+I'm a solo founder since 2010s: Ideation > Design > Code > DevOps > Launch. (Yup, I suck at Marketing. It mostly ends at Launch)
+
+Day job: UX Designer / UX Engineer
 
 ### The power of one
 
