@@ -14,7 +14,7 @@ That's the whole bet, and everything below is me building it in public.
 
 ### ⚡ Ottabase
 
-[![Ottabase: your co-founder is this monorepo](https://ottabase.com/ottabase.com.dark.png)](https://ottabase.com/)
+[![Ottabase: your co-founder is this monorepo](assets/images/ottabase.com_dark.png)](https://ottabase.com/)
 
 One open-source "all-included" monorepo with auth, OttaORM, queues, cron, realtime, blog/CMS, RBAC, RLS and UI components, wired together for multi-tenant SaaS on Cloudflare Workers. An idea on Friday, a product on Monday is a reality for the solo-founder with Ottabase. MIT licensed.
 
