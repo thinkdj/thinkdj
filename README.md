@@ -1,28 +1,20 @@
+<!-- Nov 2026  -->
 ### Hello! I'm @thinkdj. I make things.
-
-<!-- Oct 2026  -->
-
 I'm a solo founder since 2010s: Ideation > Design > Code > DevOps > Launch. (Yup, I suck at Marketing. It mostly ends at Launch)
-
 Day job: UX Designer / UX Engineer
 
 ### The power of one
+_Otta (ഒറ്റ)_ is Malayalam for "one". One person, one framework, one runtime, _built for many_.
+That's the whole bet, and everything here is me building in public. 
 
-_Otta (ഒറ്റ)_ is Malayalam for "one". One person, one framework, one runtime, _for many_.
-
-That's the whole bet, and everything below is me building it in public.
-
-### ⚡ Ottabase
-
+### ⚡Ottabase
 [![Ottabase: your co-founder is this monorepo](assets/images/ottabase.com_dark.png)](https://ottabase.com/)
-
 One open-source "all-included" monorepo with auth, OttaORM, queues, cron, realtime, blog/CMS, RBAC, RLS and UI components, wired together for multi-tenant SaaS on Cloudflare Workers. An idea on Friday, a product on Monday is a reality for the solo-founder with Ottabase. MIT licensed.
 
-**[⚡Star the repo](https://github.com/thinkdj/ottabase)** · [⚡ottabase.com](https://ottabase.com) · [⚡Live demo](https://demo.ottabase.com)
+**[⚡Star the repo](https://github.com/thinkdj/ottabase)** · [ottabase.com](https://ottabase.com) · [Live demo](https://demo.ottabase.com)
 
 #### Some other small open-source things
-
-- [Herald](https://github.com/thinkdj/herald): self-hosted update feeds and downloads for Tauri and Electron apps, on one Worker.
+- [Herald](https://github.com/thinkdj/herald): self-hosted update feeds and downloads for Tauri and Electron app updaters, on one Cloudflare Worker.
 - [Domain-Parkour](https://github.com/thinkdj/domain-parkour): minimal domain parking and coming-soon pages on Cloudflare Workers.
 - [PR Pulse](https://github.com/thinkdj/prpulse.gh.devcp): a control panel for your GitHub pull requests.
 
