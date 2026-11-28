@@ -8,7 +8,7 @@ _Otta (ഒറ്റ)_ is Malayalam for "one". One person, one framework, one run
 That's the whole bet, and everything here is me building in public. 
 
 ### ⚡Ottabase
-[![Ottabase: your co-founder is this monorepo](assets/images/ottabase.com_dark.png)](https://ottabase.com/)
+[![Ottabase: your co-founder is this monorepo](assets/images/ottabase.com_dark.png?v=2026-11-29)](https://ottabase.com/?from=gh-profile)
 One open-source "all-included" monorepo with auth, OttaORM, queues, cron, realtime, blog/CMS, RBAC, RLS and UI components, wired together for multi-tenant SaaS on Cloudflare Workers. An idea on Friday, a product on Monday is a reality for the solo-founder with Ottabase. MIT licensed.
 
 **[⚡Star the repo](https://github.com/thinkdj/ottabase)** · [ottabase.com](https://ottabase.com) · [Live demo](https://demo.ottabase.com)
